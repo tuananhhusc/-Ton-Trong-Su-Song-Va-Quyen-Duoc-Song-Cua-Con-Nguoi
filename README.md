@@ -306,14 +306,14 @@ Du an da duoc cau hinh workflow deploy tai:
 - Moi lan push len `master` hoac `main`, workflow se:
 1. Cai dependency (`npm ci`)
 2. Build static export (`npm run build`, tao thu muc `out/`)
-3. Upload artifact `out/`
-4. Deploy len GitHub Pages
+3. Push noi dung `out/` len nhanh `gh-pages`
 
 ### 15.2 Dieu kien bat buoc tren GitHub
 
 Trong repository settings:
 1. Vao `Settings` -> `Pages`
-2. Chon `Build and deployment` -> `Source: GitHub Actions`
+2. Chon `Build and deployment` -> `Source: Deploy from a branch`
+3. Chon branch: `gh-pages` va folder: `/ (root)`
 
 ### 15.3 URL sau khi deploy
 
